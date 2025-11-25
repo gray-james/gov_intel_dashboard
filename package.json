@@ -1,0 +1,44 @@
+{
+  "name": "gov-intel-dashboard",
+  "version": "1.0.0",
+  "description": "Australian Government Intelligence Dashboard - Aggregates and visualizes data from APS job vacancies, government tenders, spending data, and agency reports",
+  "main": "backend/scrapers/scrape_gazette.js",
+  "scripts": {
+    "scrape:gazette": "node backend/scrapers/scrape_gazette.js",
+    "download:weekly": "node backend/scrapers/download_weekly.js",
+    "parse:pdf": "node backend/parsers/pdf_extractor.js",
+    "parse:batch": "node backend/parsers/batch_process_pdfs.js",
+    "parse:test": "node backend/parsers/test_parser.js",
+    "db:create": "node backend/database/create_database.js",
+    "db:export": "node backend/database/export_to_csv.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "government",
+    "data",
+    "scraping",
+    "aps",
+    "jobs",
+    "tenders",
+    "austender",
+    "dashboard",
+    "analytics",
+    "australia"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/gov-intel-dashboard.git"
+  },
+  "dependencies": {
+    "pdf-parse": "^2.4.5",
+    "pdf2json": "^4.0.0",
+    "puppeteer": "^24.31.0",
+    "sqlite3": "^5.1.7"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

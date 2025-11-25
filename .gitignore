@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Data files (too large for git)
+data/
+*.db
+*.pdf
+processing_log.json
+sample_extracted_text.txt
+pdf_analysis_output.txt
+
+# Keep data structure but ignore contents
+!data/.gitkeep
+!data/raw/.gitkeep
+!data/raw/gazettes/.gitkeep
+!data/raw/austender/.gitkeep
+!data/raw/spending/.gitkeep
+!data/processed/.gitkeep
+!data/processed/exports/.gitkeep
+!data/cache/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build outputs
+frontend/dist/
+frontend/build/
+build/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Test coverage
+coverage/
+
+# Misc
+*.bak
+*.tmp
+.cache/
